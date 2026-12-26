@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import "./App.css";
-import Chat from "./Chat";
+import Chat from "./chat";
 
 const API_URL = "http://127.0.0.1:8000";
 
